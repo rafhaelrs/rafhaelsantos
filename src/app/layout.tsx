@@ -22,13 +22,13 @@ export const metadata: Metadata = {
   ),
   title: "Rafhael Santos | Gestor de Tecnologia, Governança, P&D e IA",
   description:
-    "Mais de 26 anos em liderança de TI, governança de processos e BPO (Omino Tech), gestão de contratos públicos críticos, P&D, Inteligência Artificial e formação de talentos (Senai SP).",
+    "Mais de 26 anos em liderança de TI, governança de processos e BPO, gestão de contratos públicos críticos, P&D, Inteligência Artificial e formação de talentos (Senai SP).",
   keywords: [
     "Rafhael Rodrigo Santos",
     "Rafhael Santos",
     "Gestor de TI",
     "Governança de Processos",
-    "Omino Tech",
+    "Consultoria BPO",
     "Senai São Paulo",
     "Transformação Digital",
     "Inteligência Artificial",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Rafhael Santos | Gestor de Tecnologia, Governança, P&D e IA",
     description:
-      "Liderança de TI, Governança & BPO (Omino Tech), Automação com IA e Educação Tecnológica (Senai SP).",
+      "Liderança de TI, Governança & BPO, Automação com IA e Educação Tecnológica (Senai SP).",
     images: ["/images/rafhael.png"],
   },
   robots: {
@@ -80,10 +80,7 @@ const jsonLd = {
     addressCountry: "BR",
   },
   sameAs: [SHARED_CONTACT.linkedinUrl],
-  worksFor: [
-    { "@type": "Organization", name: "Senai São Paulo" },
-    { "@type": "Organization", name: "Omino Tech" },
-  ],
+  worksFor: [{ "@type": "Organization", name: "Senai São Paulo" }],
 };
 
 const themeInitScript = `

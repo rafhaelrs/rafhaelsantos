@@ -217,17 +217,17 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       themeDark: "Ativar modo escuro",
     },
     hero: {
-      badge: "Senai SP · Omino Tech · +26 anos em TI",
+      badge: "Senai SP · +26 anos em TI · Governança & IA",
       name: "Rafhael Rodrigo Santos",
       headline:
         "Gestor de Tecnologia, Governança, P&D & Inteligência Artificial",
       subheadline:
-        "Uno pessoas, processos e tecnologia para transformar operações complexas em resultados mensuráveis — atuando em liderança de TI, consultoria de governança e BPO (Omino Tech), automação com IA e educação tecnológica (Senai SP).",
+        "Uno pessoas, processos e tecnologia para transformar operações complexas em resultados mensuráveis — atuando em liderança de TI, consultoria de governança e BPO, automação com IA e educação tecnológica (Senai SP).",
       ctaPrimary: "Falar no WhatsApp",
       ctaCv: "Baixar / Imprimir CV",
       ctaLinkedin: "LinkedIn",
       photoAlt: "Retrato profissional de Rafhael Rodrigo Santos",
-      locationLabel: "São José do Rio Preto, SP · Remoto & Presencial",
+      locationLabel: "São José do Rio Preto / Catanduva, SP · Remoto & Presencial",
     },
     kpis: [
       {
@@ -261,7 +261,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       pillars: [
         {
           icon: "governance",
-          title: "Governança & BPO (Omino Tech)",
+          title: "Governança de TI, Processos & BPO",
           subtitle: "Maturidade Operacional & Contratos",
           description:
             "Estruturação de fluxos auditáveis, KPIs, SLAs e redefinição de modelos de precificação — migrando de horas para entrega e resultado.",
@@ -320,15 +320,15 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
           stack: ["ITIL 4", "Agile / Scrum", "KPIs & SLAs", "P&D", "Setor Público"],
         },
         {
-          id: "omino-bystartup",
+          id: "bystartup-governance",
           tag: "IA, Automação & Governança BPO",
           title: "Automação com IA/LLMs e Modelagem de Processos por Resultado",
-          organization: "Omino Tech & ByStartup™",
+          organization: "ByStartup™ & Consultoria Independente",
           metric: "IA integrada a operações",
           context:
             "Empresas e operações de software buscavam escalar entregas, estruturar governança interna e incorporar Inteligência Artificial sem perder previsibilidade.",
           action:
-            "Coordenei squads de desenvolvimento e iniciativas de IA/LLMs integradas a processos operacionais e administrativos; na Omino Tech, estruturo governança, documentação auditável e contratos baseados em entrega.",
+            "Coordenei squads de desenvolvimento e iniciativas de IA/LLMs integradas a processos operacionais e administrativos; em atuação consultiva independente, estruturei governança, documentação auditável e contratos baseados em entrega.",
           result:
             "Maior clareza organizacional, fluxos rastreáveis, evolução profissional de equipes e transformação de tecnologia e automação em valor mensurável de negócio.",
           stack: ["IA & LLMs", "Automação", "Governança BPO", "Gestão de Squads", "Estratégia"],
@@ -375,27 +375,27 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
         {
           id: "senai",
           role: "Instrutor de Formação Profissional III",
-          company: "Senai São Paulo",
+          company: "Senai São Paulo (Regional São José do Rio Preto)",
           period: "Jan 2026 – Atual",
-          location: "José Bonifácio, SP · Presencial",
+          location: "Catanduva, SP (início em José Bonifácio, SP) · Presencial",
           type: "Tempo integral",
           featured: true,
           summary:
-            "Formação tecnológica de alunos do Novo Ensino Médio com foco em inovação, mercado de trabalho e uso aplicado de Inteligência Artificial.",
+            "Formação tecnológica de alunos do Novo Ensino Médio com foco em inovação, mercado de trabalho e uso aplicado de Inteligência Artificial — atuando em Catanduva-SP desde setembro de 2026 após iniciar na unidade de José Bonifácio-SP.",
           highlights: [
-            "Desenvolvimento de atividades educacionais integrando teoria e prática com foco em resolução de problemas e pensamento sistêmico.",
-            "Uso estratégico de tecnologia e Inteligência Artificial como recursos de apoio ao processo de aprendizagem.",
+            "Atuação contínua pelo Senai SP (sede regional de São José do Rio Preto), assumindo a operação em Catanduva-SP em setembro de 2026 após ciclo inicial em José Bonifácio-SP.",
+            "Desenvolvimento de atividades educacionais integrando teoria e prática com foco em resolução de problemas, pensamento sistêmico e uso estratégico de IA.",
             "Formação alinhada às diretrizes institucionais do Senai SP e às competências exigidas pelo mercado atual.",
           ],
           skills: ["Educação Tecnológica", "IA Aplicada", "Pensamento Sistêmico", "Mentoria"],
         },
         {
-          id: "omino",
-          role: "Sócio Proprietário · Consultor de Governança & BPO",
-          company: "Omino Tech",
-          period: "Out 2024 – Atual",
+          id: "independent-consulting",
+          role: "Consultor Independente · Governança de TI, Processos & BPO",
+          company: "Consultoria Independente",
+          period: "Out 2024 – Set 2026",
           location: "São José do Rio Preto, SP · Remoto",
-          type: "Empreendedorismo / Consultoria",
+          type: "Consultoria / Projetos",
           featured: true,
           summary:
             "Consultoria voltada à estruturação de processos internos, maturidade organizacional, governança e continuidade de negócios.",
@@ -701,13 +701,13 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       eyebrow: "Vamos Conversar",
       title: "Pronto para gerar resultados juntos?",
       subtitle:
-        "Disponível para conversas sobre liderança de TI, consultoria em governança e BPO pela Omino Tech, projetos de automação com IA ou palestras e treinamentos.",
+        "Disponível para conversas sobre liderança de TI, consultoria em governança e processos, projetos de automação com IA ou palestras e treinamentos.",
       availability: "Aberto a conexões estratégicas, consultoria e projetos",
       emailLabel: "E-mail",
       whatsappLabel: "Telefone / WhatsApp",
       linkedinLabel: "LinkedIn",
       locationLabel: "Localização",
-      locationValue: "São José do Rio Preto, SP · Remoto & Presencial",
+      locationValue: "São José do Rio Preto / Catanduva, SP · Remoto & Presencial",
       whatsappAction: "Iniciar conversa no WhatsApp",
       emailAction: "Enviar e-mail",
     },
@@ -750,17 +750,17 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       themeDark: "Switch to dark mode",
     },
     hero: {
-      badge: "Senai SP · Omino Tech · 26+ yrs in IT",
+      badge: "Senai SP · 26+ yrs in IT · Governance & AI",
       name: "Rafhael Rodrigo Santos",
       headline:
         "Technology, Governance, R&D & Artificial Intelligence Manager",
       subheadline:
-        "I connect people, processes, and technology to turn complex operations into measurable business value — working across IT leadership, governance & BPO consulting (Omino Tech), AI automation, and technical education (Senai SP).",
+        "I connect people, processes, and technology to turn complex operations into measurable business value — working across IT leadership, governance & BPO consulting, AI automation, and technical education (Senai SP).",
       ctaPrimary: "Chat on WhatsApp",
       ctaCv: "Download / Print CV",
       ctaLinkedin: "LinkedIn",
       photoAlt: "Professional portrait of Rafhael Rodrigo Santos",
-      locationLabel: "São José do Rio Preto, SP, Brazil · Remote & On-site",
+      locationLabel: "São José do Rio Preto / Catanduva, SP, Brazil · Remote & On-site",
     },
     kpis: [
       {
@@ -794,7 +794,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       pillars: [
         {
           icon: "governance",
-          title: "Governance & BPO (Omino Tech)",
+          title: "IT Governance, Processes & BPO",
           subtitle: "Operational Maturity & Contracts",
           description:
             "Designing auditable workflows, KPIs, SLAs, and outcome-based service pricing models that turn IT delivery into measurable ROI.",
@@ -853,15 +853,15 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
           stack: ["ITIL 4", "Agile / Scrum", "KPIs & SLAs", "R&D", "Public Sector"],
         },
         {
-          id: "omino-bystartup",
+          id: "bystartup-governance",
           tag: "AI, Automation & BPO Governance",
           title: "AI/LLM Automation & Outcome-Based Service Governance",
-          organization: "Omino Tech & ByStartup™",
+          organization: "ByStartup™ & Independent Consulting",
           metric: "AI embedded in ops",
           context:
             "Technology operations and growing businesses needed to scale software delivery, establish internal governance, and adopt AI predictably.",
           action:
-            "Managed software squads integrating AI/LLMs into operational and administrative workflows; through Omino Tech, structured auditable documentation and delivery-based contracts.",
+            "Managed software squads integrating AI/LLMs into operational and administrative workflows; through independent consulting, structured auditable documentation and delivery-based contracts.",
           result:
             "Stronger organizational clarity, traceable workflows, elevated team maturity, and pragmatic AI adoption directly tied to business value.",
           stack: ["AI & LLMs", "Automation", "BPO Governance", "Tech Squads", "Strategy"],
@@ -908,27 +908,27 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
         {
           id: "senai",
           role: "Vocational Training Instructor III",
-          company: "Senai São Paulo",
+          company: "Senai São Paulo (São José do Rio Preto Regional HQ)",
           period: "Jan 2026 – Present",
-          location: "José Bonifácio, SP · On-site",
+          location: "Catanduva, SP (started in José Bonifácio, SP) · On-site",
           type: "Full-time",
           featured: true,
           summary:
-            "Technology and innovation educator preparing high-school vocational students for modern market demands.",
+            "Technology and innovation educator preparing vocational high-school students for market demands — serving in Catanduva-SP since September 2026 after an initial cycle in José Bonifácio-SP.",
           highlights: [
-            "Design and deliver hands-on learning activities connecting theory and practice with problem solving and systems thinking.",
-            "Integrate technology and Artificial Intelligence as practical accelerators in the learning journey.",
+            "Continuous tenure with Senai SP (São José do Rio Preto regional headquarters), transitioning to the Catanduva-SP unit in September 2026 after starting in José Bonifácio-SP.",
+            "Design and deliver hands-on learning activities connecting theory and practice with problem solving, systems thinking, and applied Artificial Intelligence.",
             "Aligned with Senai SP institutional standards and real-world industry competencies.",
           ],
           skills: ["Tech Education", "Applied AI", "Systems Thinking", "Mentoring"],
         },
         {
-          id: "omino",
-          role: "Managing Partner · Governance & BPO Consultant",
-          company: "Omino Tech",
-          period: "Oct 2024 – Present",
+          id: "independent-consulting",
+          role: "Independent Consultant · IT Governance, Processes & BPO",
+          company: "Independent Consulting",
+          period: "Oct 2024 – Sep 2026",
           location: "São José do Rio Preto, SP · Remote",
-          type: "Entrepreneurship / Consulting",
+          type: "Consulting / Projects",
           featured: true,
           summary:
             "Helping organizations structure internal processes, raise operational maturity, and ensure business continuity.",
@@ -1234,13 +1234,13 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       eyebrow: "Get in Touch",
       title: "Ready to build measurable results together?",
       subtitle:
-        "Available to discuss IT leadership roles, governance & BPO consulting via Omino Tech, AI automation initiatives, or corporate training.",
+        "Available to discuss IT leadership roles, governance & process consulting, AI automation initiatives, or corporate training.",
       availability: "Open to strategic connections, consulting & projects",
       emailLabel: "Email",
       whatsappLabel: "Phone / WhatsApp",
       linkedinLabel: "LinkedIn",
       locationLabel: "Location",
-      locationValue: "São José do Rio Preto, SP, Brazil · Remote & On-site",
+      locationValue: "São José do Rio Preto / Catanduva, SP, Brazil · Remote & On-site",
       whatsappAction: "Message on WhatsApp",
       emailAction: "Send an email",
     },
@@ -1283,17 +1283,17 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       themeDark: "Activar modo oscuro",
     },
     hero: {
-      badge: "Senai SP · Omino Tech · +26 años en TI",
+      badge: "Senai SP · +26 años en TI · Gobernanza e IA",
       name: "Rafhael Rodrigo Santos",
       headline:
         "Gerente de Tecnología, Gobernanza, I+D e Inteligencia Artificial",
       subheadline:
-        "Conecto personas, procesos y tecnología para transformar operaciones complejas en resultados medibles — actuando en liderazgo de TI, consultoría en gobernanza y BPO (Omino Tech), automatización con IA y educación tecnológica (Senai SP).",
+        "Conecto personas, procesos y tecnología para transformar operaciones complejas en resultados medibles — actuando en liderazgo de TI, consultoría en gobernanza y BPO, automatización con IA y educación tecnológica (Senai SP).",
       ctaPrimary: "Hablar por WhatsApp",
       ctaCv: "Descargar / Imprimir CV",
       ctaLinkedin: "LinkedIn",
       photoAlt: "Retrato profesional de Rafhael Rodrigo Santos",
-      locationLabel: "São José do Rio Preto, SP, Brasil · Remoto y Presencial",
+      locationLabel: "São José do Rio Preto / Catanduva, SP, Brasil · Remoto y Presencial",
     },
     kpis: [
       {
@@ -1327,7 +1327,7 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       pillars: [
         {
           icon: "governance",
-          title: "Gobernanza y BPO (Omino Tech)",
+          title: "Gobernanza de TI, Procesos y BPO",
           subtitle: "Madurez Operativa y Contratos",
           description:
             "Diseño de flujos auditables, KPIs, SLAs y modelos de precios basados en entregas y resultados medibles.",
@@ -1386,15 +1386,15 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
           stack: ["ITIL 4", "Agile / Scrum", "KPIs & SLAs", "I+D", "Sector Público"],
         },
         {
-          id: "omino-bystartup",
+          id: "bystartup-governance",
           tag: "IA, Automatización y Gobernanza BPO",
           title: "Automatización con IA/LLMs y Modelado por Resultados",
-          organization: "Omino Tech y ByStartup™",
+          organization: "ByStartup™ y Consultoría Independiente",
           metric: "IA integrada en operaciones",
           context:
             "Equipos de software y empresas buscaban escalar entregas, profesionalizar su gobernanza e integrar Inteligencia Artificial de forma predecible.",
           action:
-            "Coordiné equipos tecnológicos integrando IA/LLMs a procesos operativos y administrativos; desde Omino Tech estructuro gobernanza auditable y contratos por entrega.",
+            "Coordiné equipos tecnológicos integrando IA/LLMs a procesos operativos y administrativos; en consultoría independiente estructuré gobernanza auditable y contratos por entrega.",
           result:
             "Mayor claridad organizacional, flujos trazables, evolución profesional de equipos y adopción de IA orientada a retorno de negocio.",
           stack: ["IA & LLMs", "Automatización", "Gobernanza BPO", "Squads Tech", "Estrategia"],
@@ -1441,27 +1441,27 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
         {
           id: "senai",
           role: "Instructor de Formación Profesional III",
-          company: "Senai São Paulo",
+          company: "Senai São Paulo (Sede Regional São José do Rio Preto)",
           period: "Ene 2026 – Actualidad",
-          location: "José Bonifácio, SP · Presencial",
+          location: "Catanduva, SP (inicio en José Bonifácio, SP) · Presencial",
           type: "Tiempo completo",
           featured: true,
           summary:
-            "Formación tecnológica e innovación para estudiantes de educación media técnica orientados al mercado laboral.",
+            "Formación tecnológica e innovación para estudiantes de educación media técnica — actuando en Catanduva-SP desde septiembre de 2026 tras iniciar en José Bonifácio-SP.",
           highlights: [
-            "Diseño de experiencias educativas que integran teoría, práctica, resolución de problemas y pensamiento sistémico.",
-            "Uso estratégico de la tecnología y la Inteligencia Artificial como herramientas de aprendizaje.",
+            "Actuación continua en Senai SP (sede regional de São José do Rio Preto), asumiendo la operación en Catanduva-SP en septiembre de 2026 tras el ciclo inicial en José Bonifácio-SP.",
+            "Diseño de experiencias educativas que integran teoría, práctica, resolución de problemas, pensamiento sistémico e Inteligencia Artificial.",
             "Formación alineada a las directrices de Senai SP y a las competencias actuales de la industria.",
           ],
           skills: ["Educación Tech", "IA Aplicada", "Pensamiento Sistémico", "Mentoría"],
         },
         {
-          id: "omino",
-          role: "Socio Propietario · Consultor de Gobernanza y BPO",
-          company: "Omino Tech",
-          period: "Oct 2024 – Actualidad",
+          id: "independent-consulting",
+          role: "Consultor Independiente · Gobernanza de TI, Procesos y BPO",
+          company: "Consultoría Independiente",
+          period: "Oct 2024 – Sep 2026",
           location: "São José do Rio Preto, SP · Remoto",
-          type: "Emprendimiento / Consultoría",
+          type: "Consultoría / Proyectos",
           featured: true,
           summary:
             "Consultoría enfocada en estructuración de procesos internos, madurez organizacional, gobernanza y continuidad.",
@@ -1767,13 +1767,13 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
       eyebrow: "Conversemos",
       title: "¿Listos para generar resultados juntos?",
       subtitle:
-        "Disponible para conversar sobre liderazgo de TI, consultoría en gobernanza y BPO con Omino Tech, proyectos de automatización con IA o capacitaciones.",
+        "Disponible para conversar sobre liderazgo de TI, consultoría en gobernanza y procesos, proyectos de automatización con IA o capacitaciones.",
       availability: "Abierto a conexiones estratégicas, consultoría y proyectos",
       emailLabel: "Correo electrónico",
       whatsappLabel: "Teléfono / WhatsApp",
       linkedinLabel: "LinkedIn",
       locationLabel: "Ubicación",
-      locationValue: "São José do Rio Preto, SP, Brasil · Remoto y Presencial",
+      locationValue: "São José do Rio Preto / Catanduva, SP, Brasil · Remoto y Presencial",
       whatsappAction: "Escribir por WhatsApp",
       emailAction: "Enviar correo",
     },
