@@ -283,9 +283,9 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
         {
           icon: "education",
           title: "Educação & Mentoria (Senai SP)",
-          subtitle: "Formação de Talentos & Liderança",
+          subtitle: "Curso Técnico em Multimídia",
           description:
-            "Atuação como Instrutor de Formação Profissional III, integrando teoria, prática, pensamento sistêmico e IA para formar profissionais adaptáveis.",
+            "Atuação como Instrutor de Formação Profissional III no Novo Ensino Médio (em docência compartilhada), integrando design digital, audiovisual, gamificação e gestão de projetos.",
         },
       ],
     },
@@ -381,13 +381,13 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
           type: "Tempo integral",
           featured: true,
           summary:
-            "Formação tecnológica de alunos do Novo Ensino Médio com foco em inovação, mercado de trabalho e uso aplicado de Inteligência Artificial — atuando em Catanduva-SP desde setembro de 2026 após iniciar na unidade de José Bonifácio-SP.",
+            "Atuação no Curso Técnico em Multimídia voltado a alunos do Novo Ensino Médio — em Catanduva-SP desde setembro de 2026, após ciclo inicial em José Bonifácio-SP.",
           highlights: [
-            "Atuação contínua pelo Senai SP (sede regional de São José do Rio Preto), assumindo a operação em Catanduva-SP em setembro de 2026 após ciclo inicial em José Bonifácio-SP.",
-            "Desenvolvimento de atividades educacionais integrando teoria e prática com foco em resolução de problemas, pensamento sistêmico e uso estratégico de IA.",
-            "Formação alinhada às diretrizes institucionais do Senai SP e às competências exigidas pelo mercado atual.",
+            "Aulas ministradas em docência compartilhada (em dupla de professores) pelo Senai SP (sede regional de São José do Rio Preto), integrando teoria e prática para o mercado.",
+            "Formação prática em Fundamentos do Design Digital, Fotografia, Projetos de Áudio e Vídeo, Elementos de Gamificação em Design Digital e Gestão de Projetos de Design Digital.",
+            "Apoio ao desenvolvimento de pensamento criativo, trabalho em equipe e orientações pontuais sobre ferramentas digitais e IA conforme as demandas dos alunos.",
           ],
-          skills: ["Educação Tecnológica", "IA Aplicada", "Pensamento Sistêmico", "Mentoria"],
+          skills: ["Design Digital", "Áudio e Vídeo", "Gamificação", "Gestão de Projetos", "Docência"],
         },
         {
           id: "independent-consulting",
@@ -816,9 +816,9 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
         {
           icon: "education",
           title: "Education & Mentoring (Senai SP)",
-          subtitle: "Talent Development & Leadership",
+          subtitle: "Technical Program in Multimedia",
           description:
-            "Serving as Vocational Training Instructor III, integrating hands-on problem solving, systems thinking, and AI into workforce readiness.",
+            "Serving as Vocational Training Instructor III for high-school students (in co-teaching), combining digital design, audio/video production, gamification, and project management.",
         },
       ],
     },
@@ -914,13 +914,13 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
           type: "Full-time",
           featured: true,
           summary:
-            "Technology and innovation educator preparing vocational high-school students for market demands — serving in Catanduva-SP since September 2026 after an initial cycle in José Bonifácio-SP.",
+            "Teaching in the Technical Program in Multimedia for vocational high-school students — serving in Catanduva-SP since September 2026 after an initial cycle in José Bonifácio-SP.",
           highlights: [
-            "Continuous tenure with Senai SP (São José do Rio Preto regional headquarters), transitioning to the Catanduva-SP unit in September 2026 after starting in José Bonifácio-SP.",
-            "Design and deliver hands-on learning activities connecting theory and practice with problem solving, systems thinking, and applied Artificial Intelligence.",
-            "Aligned with Senai SP institutional standards and real-world industry competencies.",
+            "Co-teaching classes alongside a partner instructor under Senai SP (São José do Rio Preto regional headquarters), bridging theory and hands-on market practice.",
+            "Hands-on instruction covering Fundamentals of Digital Design, Photography, Audio & Video Projects, Gamification in Digital Design, and Digital Design Project Management.",
+            "Mentoring students in creative problem solving, teamwork, and offering guidance on digital tools and AI whenever student questions arise.",
           ],
-          skills: ["Tech Education", "Applied AI", "Systems Thinking", "Mentoring"],
+          skills: ["Digital Design", "Audio & Video", "Gamification", "Project Management", "Teaching"],
         },
         {
           id: "independent-consulting",
@@ -1349,9 +1349,9 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
         {
           icon: "education",
           title: "Educación y Mentoría (Senai SP)",
-          subtitle: "Formación de Talento y Liderazgo",
+          subtitle: "Curso Técnico en Multimedia",
           description:
-            "Instructor de Formación Profesional III, integrando práctica, pensamiento sistémico e IA en la preparación de nuevos talentos.",
+            "Instructor de Formación Profesional III en educación media técnica (docencia compartida), integrando diseño digital, audiovisual, gamificación y gestión de proyectos.",
         },
       ],
     },
@@ -1447,13 +1447,13 @@ export const PORTFOLIO_DATA: Record<Locale, PortfolioContent> = {
           type: "Tiempo completo",
           featured: true,
           summary:
-            "Formación tecnológica e innovación para estudiantes de educación media técnica — actuando en Catanduva-SP desde septiembre de 2026 tras iniciar en José Bonifácio-SP.",
+            "Docencia en el Curso Técnico en Multimedia para estudiantes de educación media técnica — actuando en Catanduva-SP desde septiembre de 2026 tras iniciar en José Bonifácio-SP.",
           highlights: [
-            "Actuación continua en Senai SP (sede regional de São José do Rio Preto), asumiendo la operación en Catanduva-SP en septiembre de 2026 tras el ciclo inicial en José Bonifácio-SP.",
-            "Diseño de experiencias educativas que integran teoría, práctica, resolución de problemas, pensamiento sistémico e Inteligencia Artificial.",
-            "Formación alineada a las directrices de Senai SP y a las competencias actuales de la industria.",
+            "Clases impartidas en docencia compartida (junto a otro profesor) por Senai SP (sede regional de São José do Rio Preto), integrando teoría y práctica de mercado.",
+            "Formación práctica en Fundamentos del Diseño Digital, Fotografía, Proyectos de Audio y Video, Elementos de Gamificación en Diseño Digital y Gestión de Proyectos de Diseño Digital.",
+            "Acompañamiento en creatividad, trabajo en equipo y orientaciones puntuales sobre herramientas digitales e IA según el interés de los alumnos.",
           ],
-          skills: ["Educación Tech", "IA Aplicada", "Pensamiento Sistémico", "Mentoría"],
+          skills: ["Diseño Digital", "Audio y Video", "Gamificación", "Gestión de Proyectos", "Docencia"],
         },
         {
           id: "independent-consulting",
